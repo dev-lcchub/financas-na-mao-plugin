@@ -1,13 +1,13 @@
 {
   "name": "financas-na-mao-sebrae",
   "displayName": "Finanças na Mão – Sebrae",
-  "version": "0.2.0",
-  "description": "Finanças na Mão – Sebrae RN: consulte o caixa da empresa (Open Finance), recebíveis de cartão, pedidos de crédito e propostas recebidas, só para consulta e com orientação de crédito consciente.",
+  "version": "0.3.0",
+  "description": "Finanças na Mão – Sebrae RN: consulte o caixa da empresa (Open Finance), recebíveis de cartão, pedidos de crédito e propostas recebidas, só para consulta e com orientação de crédito consciente. Desenvolvido e operado pela LCC.hub, parceira tecnológica do Sebrae RN.",
   "author": {
-    "name": "Finanças na Mão – Sebrae RN",
-    "url": "https://financasnamao.rn.sebrae.com.br"
+    "name": "LCC.hub (A L P de Vasconcelos Ltda)",
+    "url": "https://lcchub.com.br/conectores"
   },
-  "homepage": "https://financasnamao.rn.sebrae.com.br",
+  "homepage": "https://lcchub.com.br/conectores#financas-na-mao-sebrae",
   "repository": "https://github.com/dev-lcchub/financas-na-mao-plugin",
   "license": "LicenseRef-Proprietary",
   "keywords": [
@@ -19,7 +19,7 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://sebrae.lcchub.com.br/legal/financas-na-mao/politica-de-privacidade.html",
-  "supportUrl": "https://wa.me/558499940902",
+  "supportUrl": "https://lcchub.com.br/conectores#suporte",
   "documentationUrl": "https://github.com/dev-lcchub/financas-na-mao-plugin#readme",
   "termsOfServiceUrl": "https://sebrae.lcchub.com.br/legal/financas-na-mao/termos-e-condicoes-de-uso.html"
 }
