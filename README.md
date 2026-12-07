@@ -2,7 +2,10 @@
 
 Plugin do **Finanças na Mão**, programa do Sebrae RN que ajuda o micro e pequeno
 empreendedor a organizar o caixa e a buscar crédito com consciência.
-Tecnologia LCC.hub, parceira do Sebrae RN.
+Desenvolvido, publicado e operado pela LCC.hub (A L P de Vasconcelos Ltda),
+parceira tecnológica do Sebrae RN, com autorização do Sebrae RN para usar a
+marca Finanças na Mão. O Sebrae RN é o controlador dos dados; a LCC.hub, a
+operadora.
 
 Com o plugin, quem já usa o Finanças na Mão conversa com o Claude sobre os
 próprios dados, em português:
@@ -20,6 +23,13 @@ O plugin não contrata crédito, não antecipa recebíveis, não faz pagamentos 
 transferências e não pede senha de banco. Essas ações continuam no site do
 Finanças na Mão.
 
+## Dados
+
+As respostas do conector trazem só o necessário para a pergunta: sem CPF, sem
+número completo de conta (só o banco e os 4 últimos dígitos) e sem dados de
+contato de terceiros, como os do cônjuge. Detalhes na seção 15 da política de
+privacidade.
+
 ## Como funciona
 
 - **Skill** `financas-na-mao`: orienta o assistente (tom, limites e crédito
@@ -30,10 +40,11 @@ Finanças na Mão.
 
 ## Links
 
-- Site: https://financasnamao.rn.sebrae.com.br
+- Programa: https://financasnamao.rn.sebrae.com.br
+- Publisher e conectores: https://lcchub.com.br/conectores
 - Política de privacidade: https://sebrae.lcchub.com.br/legal/financas-na-mao/politica-de-privacidade.html
 - Termos de uso: https://sebrae.lcchub.com.br/legal/financas-na-mao/termos-e-condicoes-de-uso.html
-- Suporte: https://wa.me/558499940902
+- Suporte: https://lcchub.com.br/conectores#suporte (contato@lcchub.com.br)
 
 ## Licença
 
