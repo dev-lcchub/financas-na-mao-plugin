@@ -1,7 +1,7 @@
 {
   "name": "financas-na-mao-sebrae",
-  "displayName": "Finanças na Mão – Sebrae",
-  "version": "0.3.0",
+  "displayName": "Finanças na Mão – Sebrae RN, por LCC.hub",
+  "version": "0.3.1",
   "description": "Finanças na Mão – Sebrae RN: consulte o caixa da empresa (Open Finance), recebíveis de cartão, pedidos de crédito e propostas recebidas, só para consulta e com orientação de crédito consciente. Desenvolvido e operado pela LCC.hub, parceira tecnológica do Sebrae RN.",
   "author": {
     "name": "LCC.hub (A L P de Vasconcelos Ltda)",
