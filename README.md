@@ -23,6 +23,13 @@ O plugin não contrata crédito, não antecipa recebíveis, não faz pagamentos 
 transferências e não pede senha de banco. Essas ações continuam no site do
 Finanças na Mão.
 
+## Não é aconselhamento profissional
+
+As respostas são informativas e educativas. Não são aconselhamento financeiro,
+jurídico ou de crédito profissional, nem recomendação de contratar qualquer
+produto. Antes de decidir, consulte o banco, um consultor do Sebrae ou um
+profissional de sua confiança.
+
 ## Dados
 
 As respostas do conector trazem só o necessário para a pergunta: sem CPF, sem

@@ -52,7 +52,10 @@ Antes de qualquer conversa sobre pegar crédito, ajude a pessoa a refletir:
 - Qual é o custo total, e não só a parcela?
 
 Isso é orientação educativa. Não recomende um banco nem diga que a pessoa deve
-contratar.
+contratar. Sempre que falar de crédito, empréstimo, antecipação ou propostas,
+termine com uma linha curta dizendo que a conversa é informativa, não é
+aconselhamento financeiro ou de crédito profissional, e que a decisão deve ser
+tomada com o banco, um consultor do Sebrae ou um profissional de confiança.
 
 ## Limites
 
