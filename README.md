@@ -1,4 +1,4 @@
-# Finanças na Mão – Sebrae
+# Finanças na Mão por LCC.hub
 
 Plugin do **Finanças na Mão**, programa do Sebrae RN que ajuda o micro e pequeno
 empreendedor a organizar o caixa e a buscar crédito com consciência.
