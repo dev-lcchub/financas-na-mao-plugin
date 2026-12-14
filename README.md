@@ -39,16 +39,15 @@ privacidade.
 
 - **Skill** `financas-na-mao`: orienta o assistente (tom, limites e crédito
   consciente).
-- **Conector MCP** `https://mcp.sebrae.lcchub.com.br/mcp`: lê os dados da pessoa
+- **Conector MCP** (endereço em `.mcp.json`): lê os dados da pessoa
   depois do login OAuth com a conta do Finanças na Mão. A conexão só enxerga os
   dados da própria pessoa.
 
 ## Links
 
-- Programa: https://financasnamao.rn.sebrae.com.br
 - Publisher e conectores: https://lcchub.com.br/conectores
-- Política de privacidade: https://sebrae.lcchub.com.br/legal/financas-na-mao/politica-de-privacidade.html
-- Termos de uso: https://sebrae.lcchub.com.br/legal/financas-na-mao/termos-e-condicoes-de-uso.html
+- Política de privacidade: https://lcchub.com.br/privacidade
+- Termos de uso: https://lcchub.com.br/termos
 - Suporte: https://lcchub.com.br/conectores#suporte (contato@lcchub.com.br)
 
 ## Licença
