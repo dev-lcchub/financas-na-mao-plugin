@@ -1,11 +1,9 @@
 # Finanças na Mão por LCC.hub
 
-Plugin do **Finanças na Mão**, programa do Sebrae RN que ajuda o micro e pequeno
+Plugin do **Finanças na Mão**, programa que ajuda o micro e pequeno
 empreendedor a organizar o caixa e a buscar crédito com consciência.
-Desenvolvido, publicado e operado pela LCC.hub (A L P de Vasconcelos Ltda),
-parceira tecnológica do Sebrae RN, com autorização do Sebrae RN para usar a
-marca Finanças na Mão. O Sebrae RN é o controlador dos dados; a LCC.hub, a
-operadora.
+Desenvolvido e publicado pela LCC.hub (A L P de Vasconcelos Ltda). Quem trata
+os dados e como está descrito na política de privacidade abaixo.
 
 Com o plugin, quem já usa o Finanças na Mão conversa com o Claude sobre os
 próprios dados, em português:
@@ -27,7 +25,7 @@ Finanças na Mão.
 
 As respostas são informativas e educativas. Não são aconselhamento financeiro,
 jurídico ou de crédito profissional, nem recomendação de contratar qualquer
-produto. Antes de decidir, consulte o banco, um consultor do Sebrae ou um
+produto. Antes de decidir, consulte o banco, um consultor de negócios ou um
 profissional de sua confiança.
 
 ## Dados

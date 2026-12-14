@@ -1,8 +1,8 @@
 {
   "name": "financas-na-mao-sebrae",
   "displayName": "Finanças na Mão por LCC.hub",
-  "version": "0.3.4",
-  "description": "Finanças na Mão por LCC.hub: consulte o caixa da empresa (Open Finance), recebíveis de cartão, pedidos de crédito e propostas recebidas, só para consulta e com orientação de crédito consciente. Desenvolvido e operado pela LCC.hub, parceira tecnológica do Sebrae RN.",
+  "version": "0.3.5",
+  "description": "Finanças na Mão por LCC.hub: consulte o caixa da empresa (Open Finance), recebíveis de cartão, pedidos de crédito e propostas recebidas, só para consulta e com orientação de crédito consciente. Desenvolvido e publicado pela LCC.hub.",
   "author": {
     "name": "LCC.hub (A L P de Vasconcelos Ltda)",
     "url": "https://lcchub.com.br/conectores"
@@ -12,7 +12,6 @@
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "financas-na-mao",
-    "sebrae",
     "open-finance",
     "recebiveis",
     "credito-consciente",
